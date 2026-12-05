@@ -1,0 +1,3 @@
+ARTEFACT STATUS: NOT AVAILABLE ON RM#2
+Email artefacts (PST/OST) are PC-resident and were not present on this
+removable USB image (cfreds_2015_data_leakage_rm#2.dd).

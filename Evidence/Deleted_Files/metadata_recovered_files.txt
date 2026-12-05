@@ -1,0 +1,62 @@
+METADATA-BASED DELETED FILE RECOVERY - RM#2
+======================================================================
+Evidence: cfreds_2015_data_leakage_rm#2.dd
+Method: FAT32 8.3 / LFN directory entry parsing at residual cluster offsets
+Tool: Python struct parser (validated against pytsk3 active filesystem)
+Examination Date: 2026-06-28
+
+CONTEXT
+----------------------------------------------------------------------
+The active FAT32 filesystem contains no user files (post quick-format state).
+Volume label entry "IAMAN $_@" remains at root (MTime: 2015-03-24 15:02:36 UTC).
+Residual directory entries were recovered from unallocated cluster areas.
+
+RECOVERED FILES (17)
+----------------------------------------------------------------------
+Directory: DESIGN
+  winter_storm.amr                    14,547,968 bytes  (8.3: WINTER~1.AMR)
+  winter_whether_advisory.zip         16,381,123 bytes  (8.3: WINTER~1.ZIP)
+
+Directory: pricing decision
+  my_favorite_cars.db                  1,260,544 bytes  (8.3: MY_FAV~1.DB)
+  my_favorite_movies.7z                  100,078 bytes  (8.3: MY_FAV~1.7Z)
+  new_years_day.jpg                   10,237,535 bytes  (8.3: NEW_YE~1.JPG)
+  super_bowl.avi                      10,289,152 bytes  (8.3: SUPER_~1.AVI)
+
+Directory: PROGRESS
+  my_friends.svg                          58,368 bytes  (8.3: MY_FRI~1.SVG)
+  my_smartphone.png                    4,440,235 bytes  (8.3: MY_SMA~1.PNG)
+  new_year_calendar.one                   27,414 bytes  (8.3: NEW_YE~1.ONE)
+
+Directory: PROPOSAL
+  a_gift_from_you.gif                 35,226,880 bytes  (8.3: A_GIFT~1.GIF)
+  landscape.png                        6,484,502 bytes  (8.3: LANDSC~1.PNG)
+
+Directory: technical review
+  diary_#1d.txt                          121,441 bytes  (8.3: DIARY_~1.TXT)
+  diary_#1p.txt                          458,267 bytes  (8.3: DIARY_~2.TXT)
+  diary_#2d.txt                          658,922 bytes  (8.3: DIARY_~3.TXT)
+  diary_#2p.txt                        1,154,560 bytes  (8.3: DIARY_~4.TXT)
+  diary_#3d.txt                        2,360,832 bytes  (8.3: DI4C63~1.TXT)
+  diary_#3p.txt                          325,120 bytes  (8.3: DI1C44~1.TXT)
+
+RESIDUAL FILE CONTENT (unallocated clusters)
+----------------------------------------------------------------------
+Office document metadata strings observed:
+  [Secret Project] revised_points.ppt
+  [Secret Project] price_analysis_#2.xls
+  [Secret Project] market_shares.xls
+  [Secret Project] Progress #3.doc
+  [Secret Project] technical_review_#2.ppt
+  [Secret Project] technical_review_#3.ppt
+
+ANTI-FORENSICS INDICATOR
+----------------------------------------------------------------------
+Quick format indicator: active user directory cleared on RM#2.
+Deleted directory entries and file content residuals persist in unallocated space.
+
+NOTE
+----------------------------------------------------------------------
+Long filenames reconstructed from partial LFN sequences and 8.3 aliases.
+File sizes and 8.3 names extracted directly from directory entry structures
+at documented image offsets (evidence-based recovery).

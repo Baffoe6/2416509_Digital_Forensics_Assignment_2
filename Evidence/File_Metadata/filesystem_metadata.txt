@@ -1,0 +1,47 @@
+FILE METADATA - RM#2 USB (FAT32)
+============================================================
+{
+  "volume_label_boot_sector": "NO NAME",
+  "oem_id": "MSDOS5.0",
+  "bytes_per_sector": 512,
+  "sectors_per_cluster": 8,
+  "media_descriptor": "0xf8",
+  "total_sectors": 2097152,
+  "partition_offset_bytes": 65536
+}
+
+Path: /IAMAN $_@   (Volume Label Entry)
+  Deleted: False
+  Size: 0 bytes
+  Inode: 3
+  MTime (TSK): 2015-03-24 15:02:36 UTC
+  ATime (TSK): 
+
+Path: /$MBR
+  Deleted: False
+  Size: 512 bytes
+  Inode: 33423363
+  MTime (TSK): 
+  ATime (TSK): 
+
+Path: /$FAT1
+  Deleted: False
+  Size: 1044992 bytes
+  Inode: 33423364
+  MTime (TSK): 
+  ATime (TSK): 
+
+Path: /$FAT2
+  Deleted: False
+  Size: 1044992 bytes
+  Inode: 33423365
+  MTime (TSK): 
+  ATime (TSK): 
+
+Path: /$OrphanFiles
+  Deleted: False
+  Size: 0 bytes
+  Inode: 33423366
+  MTime (TSK): 
+  ATime (TSK): 
+

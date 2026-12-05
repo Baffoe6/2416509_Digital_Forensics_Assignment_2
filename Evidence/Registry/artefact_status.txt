@@ -1,0 +1,3 @@
+ARTEFACT STATUS: NOT AVAILABLE ON RM#2
+Windows Registry hives are not present on a FAT32 USB volume.
+USBSTOR/MountPoints2 entries for IAMAN $_@ would be on the PC image.

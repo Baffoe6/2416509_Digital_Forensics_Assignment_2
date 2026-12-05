@@ -1,0 +1,2 @@
+ARTEFACT STATUS: NOT AVAILABLE ON RM#2
+Windows Event Logs (.evtx) are PC-resident artefacts.

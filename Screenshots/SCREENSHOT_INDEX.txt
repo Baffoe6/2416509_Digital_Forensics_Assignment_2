@@ -1,0 +1,61 @@
+SCREENSHOT INDEX — Autopsy 4.23.1 (cfreds_2015_data_leakage_rm#2.dd)
+======================================================================
+Case: 2416509_Digital_Forensics_Assessment
+All figures are genuine Autopsy screenshots from RM#2 examination.
+
+Figure 1.  Fig01_Autopsy_Case_Loaded.png
+           Autopsy case successfully created and forensic image loaded.
+
+Figure 2.  Fig02_Data_Source_and_FAT32_Volume.png
+           FAT32 volume identified within the CFReDS removable media image.
+
+Figure 3.  Fig03_Deleted_Orphan_File_Structure.png
+           Recovered orphaned directories and deleted files following quick formatting.
+
+Figure 4.  Fig04_Deleted_Files_FileSystem_View.png
+           Deleted File System entries showing recoverable confidential files.
+
+Figure 5.  Fig05_File_Types_Images_View.png
+           Image files identified by Autopsy file type categorisation.
+
+Figure 6.  Fig06_EXIF_Metadata_Analysis.png
+           EXIF metadata extracted from recovered image files.
+
+Figure 7.  Fig07_Extension_Mismatch_Detected.png
+           Extension mismatch analysis identifying embedded Office objects.
+
+Figure 8.  Fig08_User_Content_Suspected.png
+           User Content Suspected artefacts identified automatically by Autopsy.
+
+Figure 9.  Fig09_Timeline_Analysis.png
+           Autopsy timeline illustrating recovered artefact chronology.
+
+Figure 10. Fig10_Discovery_Search.png
+           Discovery interface used to filter forensic artefacts.
+
+Figure 11. Fig11_Hash_Verification_MD5_SHA1_SHA256.png
+           Calculated MD5, SHA-1 and SHA-256 hashes confirming image integrity.
+
+Figure 12. Fig12_File_Type_Identification_Module.png
+           File Type Identification ingest module execution summary.
+
+Figure 13. Fig13_Extension_Mismatch_Module.png
+           Extension Mismatch Detector ingest module summary.
+
+Figure 14. Fig14_Ingest_Module_Summary.png
+           Autopsy ingest messages summarising module execution.
+
+Figure 15. Fig15_Image_Gallery_Deleted_AMR_Artefacts.png
+           Image/Video Gallery showing embedded images recovered from winter_storm.amr in $OrphanFiles.
+
+Figure 16. Fig16_Image_Gallery_Recovered_ZIP_Contents.png
+           Image/Video Gallery displaying contents extracted from winter_whether_advisory.zip.
+
+Figure 17. Fig17_Carved_Secret_Project_Documents.png
+           Carved Microsoft Office documents and embedded images from $CarvedFiles associated with Secret Project.
+
+HASH VALUES (unchanged — Figure 11)
+----------------------------------------------------------------------
+MD5:     B4644902ACAB4583A1D0F9F1A08FAA77
+SHA-1:   048961A85CA3ECED8CC73F1517442D31D4DCA0A3
+SHA-256: D930AFA23F8905E88A28041786EDBE3791B5BF41B01468027EE27A19CD59D407

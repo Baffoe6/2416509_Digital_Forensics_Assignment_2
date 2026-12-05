@@ -1,0 +1,41 @@
+FORENSIC ACQUISITION NOTES
+======================================================================
+Case: 2416509-DF-A2 | Evidence: RM2-2015-001
+Date: 28 June 2026
+Examiner: Student ID 2416509
+
+1. EVIDENCE SOURCE
+----------------------------------------------------------------------
+Dataset: NIST CFReDS Data Leakage Case — Removable Media #2
+Filename: cfreds_2015_data_leakage_rm#2.dd
+Local path: cfreds_2015_data_leakage_rm#2\cfreds_2015_data_leakage_rm#2\
+
+2. ACQUISITION DETAILS (per NIST documentation)
+----------------------------------------------------------------------
+Imaging Software: FTK Imager 3.3.0.5
+Write Blocker: Tableau USB Bridge T8-R2
+Image Format: Raw DD (uncompressed)
+Bytes per Sector: 512
+Total Sectors: 7,821,312
+Total Size: 4,004,511,744 bytes
+Source Device: SanDisk Cruzer Fit USB (4 GB, 1 GB FAT32 partition)
+
+3. EXAMINER ACTIONS
+----------------------------------------------------------------------
+[2026-06-28 08:00] Received evidence file; stored in read-only location
+[2026-06-28 08:16] Computed MD5, SHA-1, SHA-256 hashes — VERIFIED against NIST
+[2026-06-28 08:17] Partition analysis: MBR with FAT32 partition at sector 128
+[2026-06-28 08:20] Filesystem analysis via pytsk3 (read-only)
+[2026-06-28 08:30] FAT32 metadata recovery — 17 deleted file entries
+[2026-06-28 08:45] Documentation and report generation
+
+4. INTEGRITY
+----------------------------------------------------------------------
+MD5:    B4644902ACAB4583A1D0F9F1A08FAA77  VERIFIED
+SHA-1:  048961A85CA3ECED8CC73F1517442D31D4DCA0A3  VERIFIED
+SHA-256: D930AFA23F8905E88A28041786EDBE3791B5BF41B01468027EE27A19CD59D407
+
+5. NOTES
+----------------------------------------------------------------------
+Original evidence file was not modified. All analysis performed on
+working copy using read-only forensic tools.

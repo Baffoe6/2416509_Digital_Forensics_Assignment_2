@@ -1,0 +1,4 @@
+ARTEFACT STATUS: NOT AVAILABLE ON RM#2
+Browser history databases (Chrome, IE) are PC-resident artefacts.
+This USB image contains no web browser data.
+Cross-reference requires examination of cfreds_2015_data_leakage_pc image.

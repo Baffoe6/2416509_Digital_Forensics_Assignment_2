@@ -1,0 +1,161 @@
+{
+  "volume_info": {
+    "volume_label_boot_sector": "NO NAME",
+    "oem_id": "MSDOS5.0",
+    "bytes_per_sector": 512,
+    "sectors_per_cluster": 8,
+    "media_descriptor": "0xf8",
+    "total_sectors": 2097152,
+    "partition_offset_bytes": 65536
+  },
+  "fs_type": 8,
+  "root_inode": 2,
+  "active_entry_count": 5,
+  "deleted_entry_count": 0,
+  "active_entries": [
+    {
+      "path": "/IAMAN $_@   (Volume Label Entry)",
+      "name": "IAMAN $_@   (Volume Label Entry)",
+      "deleted": false,
+      "inode": 3,
+      "size": 0,
+      "type": 1,
+      "mtime_tsk": "2015-03-24 15:02:36 UTC",
+      "atime_tsk": ""
+    },
+    {
+      "path": "/$MBR",
+      "name": "$MBR",
+      "deleted": false,
+      "inode": 33423363,
+      "size": 512,
+      "type": 10,
+      "mtime_tsk": "",
+      "atime_tsk": ""
+    },
+    {
+      "path": "/$FAT1",
+      "name": "$FAT1",
+      "deleted": false,
+      "inode": 33423364,
+      "size": 1044992,
+      "type": 10,
+      "mtime_tsk": "",
+      "atime_tsk": ""
+    },
+    {
+      "path": "/$FAT2",
+      "name": "$FAT2",
+      "deleted": false,
+      "inode": 33423365,
+      "size": 1044992,
+      "type": 10,
+      "mtime_tsk": "",
+      "atime_tsk": ""
+    },
+    {
+      "path": "/$OrphanFiles",
+      "name": "$OrphanFiles",
+      "deleted": false,
+      "inode": 33423366,
+      "size": 0,
+      "type": 11,
+      "mtime_tsk": "",
+      "atime_tsk": ""
+    }
+  ],
+  "deleted_entries": [],
+  "errors": [],
+  "filename_scan_hits": [
+    {
+      "pattern": "landscape",
+      "offset": 47355552,
+      "context": "ldland fires on the landscape - especially in the wildland-urban interface.\u001f\u0000\u0000010-00-01-0"
+    },
+    {
+      "pattern": "landscape",
+      "offset": 47938274,
+      "context": "h, etc.) for entire landscapes given specific fire fuel scenarios and weather conditions."
+    },
+    {
+      "pattern": "landscape",
+      "offset": 47993482,
+      "context": "ficiency of mapping landscapes and standardize final Terrestrial Ecological Unit Inventor"
+    },
+    {
+      "pattern": "Secret Project",
+      "offset": 13687398,
+      "context": "\u0000\ufffd\u000f\u0004\u0000\u0000\u0000\u0006\u0000\u0000\u0000\u0000\u0000\ufffd\u000f%\u0000\u0000\u0000[Secret Project]\u000b\u000b\u000brevised_points.ppt\u0000\u0000\ufffd\u000fb\u0000\u0000\u0000&\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0001\u0000\u0011\u0000\u0000\u0000\u0000\u0000c\u0000\u0001\u0000\u0001\u0000\u0001\u00000\u0000\u0001\u0000"
+    },
+    {
+      "pattern": "Secret Project",
+      "offset": 18697593,
+      "context": "\u0000\u0000Bitmap Image\u0000&\u0000\u0000\u0000[Secret Project]   revised_points.ppt\u0000@\u0000\u0000\u0000HIF Research on the University of"
+    },
+    {
+      "pattern": "Secret Project",
+      "offset": 35256502,
+      "context": "\u0000\u0000\u0000\u0000\u0000\u0000(\u0000 \u0000\u0000\u0000\u0000\u0000<\u0000)\u0000\u0000[Secret Project]\n\n\nprice_analysis_#2.xls<\u0000 \u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0012\u0000\u001c\u0000\u0000\u0000\u0000\u0000(\u0000\u0000\u0000\u0000\u0000\u0000"
+    },
+    {
+      "pattern": "Secret Project",
+      "offset": 48010049,
+      "context": "\u0000\u0000\u0000\u0000\u0000\u0000$\u0000 \u0000\u0000\u0000\u0000\u0000<\u0000%\u0000\u0000[Secret Project]\n\n\nmarket_shares.xls<\u0000 \u0000\u0000\u0000/\u0000\u0000\u0000\u0000\u0000\u0010\u00000\u0000\u0000\u0000\u0000\u0000\u0012\u00000\u0000\u0000\u0000\u0000\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ufffd\u0000\ufffd"
+    },
+    {
+      "pattern": "Secret Project",
+      "offset": 57108993,
+      "context": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000[Secret Project]\r\r\r\r\r\r\r\r\r\rProgress #3.doc\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\rThis file is o"
+    },
+    {
+      "pattern": "Secret Project",
+      "offset": 105439069,
+      "context": "\u0000\ufffd\u000f\u0004\u0000\u0000\u0000\u0006\u0000\u0000\u0000\u0000\u0000\ufffd\u000f*\u0000\u0000\u0000[Secret Project]\u000b\u000b\u000btechnical_review_#2.ppt\u0000\u0000\ufffd\u000f>\u0000\u0000\u0000+\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0001\u0000\u0011\u0000\u0000\u0000\u0000\u0000c\u0000\u0003\u0000\u0003\u0000\u0003"
+    },
+    {
+      "pattern": "Secret Project",
+      "offset": 105736921,
+      "context": "ft Excel Chart\u0000+\u0000\u0000\u0000[Secret Project]   technical_review_#2.ppt\u0000E\u0000\u0000\u0000Scientific Data Stewardship "
+    },
+    {
+      "pattern": "Secret Project",
+      "offset": 105765377,
+      "context": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000[Secret Project]\r\r\r\r\r\r\r\r\r\rTechnical Review #3.doc\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\rThis f"
+    },
+    {
+      "pattern": "Secret Project",
+      "offset": 108367894,
+      "context": "\u0000\ufffd\u000f\u0004\u0000\u0000\u0000\u0006\u0000\u0000\u0000\u0000\u0000\ufffd\u000f*\u0000\u0000\u0000[Secret Project]\u000b\u000b\u000btechnical_review_#3.ppt\u0000\u0000\ufffd\u000fb\u0000\u0000\u0000+\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0001\u0000\u0011\u0000\u0000\u0000\u0000\u0000c\u0000\u0000\u0000\u0000\u0000\u0000"
+    },
+    {
+      "pattern": "Secret Project",
+      "offset": 108440220,
+      "context": "1_Office Theme\u0000+\u0000\u0000\u0000[Secret Project]   technical_review_#3.ppt\u0000.\u0000\u0000\u0000SURVIVAL SIGNALS  LISTENING "
+    },
+    {
+      "pattern": "PROPOSAL",
+      "offset": 4264160,
+      "context": "\b\ufffduOxFxF\u0000\u0000\ufffdNxFg2\u0000\u0000\u0000\u0000PROPOSAL   \u0010\bTvOxFxF\u0000\u0000\ufffdNxF\ufffd6\u0000\u0000\u0000\u0000Bi\u0000e\u0000w\u0000\u0000\u0000\ufffd\ufffd\u000f\u0000A\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0000\u0000\ufffd\ufffd\ufffd\ufffd\u0001t\u0000e"
+    },
+    {
+      "pattern": "PROGRESS",
+      "offset": 4264128,
+      "context": "\u0000\ufffdsOxFxF\u0000\u00000OxF\ufffd\u001d\u0000\u0000\u0000\u0000PROGRESS   \u0010\b\ufffduOxFxF\u0000\u0000\ufffdNxFg2\u0000\u0000\u0000\u0000PROPOSAL   \u0010\bTvOxFxF\u0000\u0000\ufffdNxF\ufffd6\u0000\u0000\u0000\u0000Bi\u0000e"
+    },
+    {
+      "pattern": "DESIGN",
+      "offset": 4264000,
+      "context": "\u0000AmOxFxF\u0000\u0000nOxF\u0000\u0000\u0000\u0000\u0000\u0000DESIGN     \u0010\b]mOxFxF\u0000\u0000'OxF\u0004\u0000\u0000\u0000\u0000\u0000Bi\u0000o\u0000n\u0000\u0000\u0000\ufffd\ufffd\u000f\u0000\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0000\u0000\ufffd\ufffd\ufffd\ufffd\u0001p"
+    },
+    {
+      "pattern": "pricing",
+      "offset": 47445901,
+      "context": " modules: costing & pricing, forecasting, billing and a web-based customer viewer.\u001f\u0000\u000000"
+    },
+    {
+      "pattern": "technical review",
+      "offset": 47843788,
+      "context": "-term assistance in technical review, problem-solving and coordination.\u001f\u0000\u0000018-50-01-05-02-2170-0"
+    }
+  ]
+}

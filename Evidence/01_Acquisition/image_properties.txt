@@ -1,0 +1,43 @@
+ACQUISITION / IMAGE PROPERTIES
+==================================================
+Source: NIST CFReDS Data Leakage Case - Removable Media #2
+Filename: cfreds_2015_data_leakage_rm#2.dd
+Format: Raw DD (Expert Witness uncompressed)
+Imaging Software: FTK Imager 3.3.0.5 (Tableau USB Bridge T8-R2 write-blocker)
+Total Size: 4,004,511,744 bytes (3.7 GB)
+Bytes per Sector: 512
+Total Sectors: 7,821,312
+Device: SanDisk Cruzer Fit USB (4 GB, partitioned 1 GB)
+Volume Label: IAMAN $_@
+File System: FAT32
+
+PARTITION TABLE
+--------------------------------------------------
+{
+  "addr": 0,
+  "start": 0,
+  "length": 1,
+  "description": "Primary Table (#0)",
+  "flags": 4
+}
+{
+  "addr": 1,
+  "start": 0,
+  "length": 128,
+  "description": "Unallocated",
+  "flags": 2
+}
+{
+  "addr": 2,
+  "start": 128,
+  "length": 2097152,
+  "description": "Win95 FAT32 (0x0b)",
+  "flags": 1
+}
+{
+  "addr": 3,
+  "start": 2097280,
+  "length": 5724032,
+  "description": "Unallocated",
+  "flags": 2
+}

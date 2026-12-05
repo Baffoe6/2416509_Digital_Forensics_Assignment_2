@@ -1,0 +1,121 @@
+[
+  {
+    "filename": "winter_storm.amr",
+    "short_name": "WINTER~1.AMR",
+    "size_bytes": 14547968,
+    "image_offset": 4268160,
+    "first_cluster": 5
+  },
+  {
+    "filename": "winter_whether_advisory.zip",
+    "short_name": "WINTER~1.ZIP",
+    "size_bytes": 16381123,
+    "image_offset": 4268288,
+    "first_cluster": 3557
+  },
+  {
+    "filename": "my_favorite_cars.db",
+    "short_name": "MY_FAV~1.DB",
+    "size_bytes": 1260544,
+    "image_offset": 35205248,
+    "first_cluster": 7558
+  },
+  {
+    "filename": "my_favorite_movies.7z",
+    "short_name": "MY_FAV~1.7Z",
+    "size_bytes": 100078,
+    "image_offset": 35205344,
+    "first_cluster": 7866
+  },
+  {
+    "filename": "new_years_day.jpg",
+    "short_name": "NEW_YE~1.JPG",
+    "size_bytes": 10237535,
+    "image_offset": 35205440,
+    "first_cluster": 7891
+  },
+  {
+    "filename": "super_bowl.avi",
+    "short_name": "SUPER_~1.AVI",
+    "size_bytes": 10289152,
+    "image_offset": 35205536,
+    "first_cluster": 10391
+  },
+  {
+    "filename": "my_friends.svg",
+    "short_name": "MY_FRI~1.SVG",
+    "size_bytes": 58368,
+    "image_offset": 57102464,
+    "first_cluster": 12904
+  },
+  {
+    "filename": "my_smartphone.png",
+    "short_name": "MY_SMA~1.PNG",
+    "size_bytes": 4440235,
+    "image_offset": 57102560,
+    "first_cluster": 12919
+  },
+  {
+    "filename": "new_year_calendar.one",
+    "short_name": "NEW_YE~1.ONE",
+    "size_bytes": 27414,
+    "image_offset": 57102656,
+    "first_cluster": 14004
+  },
+  {
+    "filename": "a_gift_from_you.gif",
+    "short_name": "A_GIFT~1.GIF",
+    "size_bytes": 35226880,
+    "image_offset": 61640832,
+    "first_cluster": 14012
+  },
+  {
+    "filename": "landscape.png",
+    "short_name": "LANDSC~1.PNG",
+    "size_bytes": 6484502,
+    "image_offset": 61640896,
+    "first_cluster": 22613
+  },
+  {
+    "filename": "diary_#1d.txt",
+    "short_name": "DIARY_~1.TXT",
+    "size_bytes": 121441,
+    "image_offset": 103362656,
+    "first_cluster": 24198
+  },
+  {
+    "filename": "diary_#1p.txt",
+    "short_name": "DIARY_~2.TXT",
+    "size_bytes": 458267,
+    "image_offset": 103362720,
+    "first_cluster": 24228
+  },
+  {
+    "filename": "diary_#2d.txt",
+    "short_name": "DIARY_~3.TXT",
+    "size_bytes": 658922,
+    "image_offset": 103362784,
+    "first_cluster": 24340
+  },
+  {
+    "filename": "diary_#2p.txt",
+    "short_name": "DIARY_~4.TXT",
+    "size_bytes": 1154560,
+    "image_offset": 103362848,
+    "first_cluster": 24501
+  },
+  {
+    "filename": "diary_#3d.txt",
+    "short_name": "DI4C63~1.TXT",
+    "size_bytes": 2360832,
+    "image_offset": 103362912,
+    "first_cluster": 24783
+  },
+  {
+    "filename": "diary_#3p.txt",
+    "short_name": "DI1C44~1.TXT",
+    "size_bytes": 325120,
+    "image_offset": 103362976,
+    "first_cluster": 25360
+  }
+]

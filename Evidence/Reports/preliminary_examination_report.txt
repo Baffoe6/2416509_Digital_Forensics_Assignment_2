@@ -1,0 +1,65 @@
+PRELIMINARY FORENSIC EXAMINATION REPORT
+======================================================================
+Case Number: 2416509-DF-A2
+Evidence ID: RM2-2015-001
+Examiner: Student ID 2416509
+Date: 28 June 2026
+
+EXECUTIVE SUMMARY
+----------------------------------------------------------------------
+Examination of NIST CFReDS RM#2 (cfreds_2015_data_leakage_rm#2.dd) confirms
+evidence integrity, identifies an unauthorized USB volume (IAMAN $_@), and
+recovers 17 deleted files containing confidential project data following
+a quick-format anti-forensics attempt.
+
+1. EVIDENCE INTEGRITY
+----------------------------------------------------------------------
+MD5 and SHA-1 hashes match NIST CFReDS published reference values.
+
+2. DEVICE IDENTIFICATION
+----------------------------------------------------------------------
+Volume Label: IAMAN $_@
+Filesystem: FAT32 (1 GB partition within 4 GB device)
+OEM ID: MSDOS5.0
+Active state: Post quick-format (user directory cleared)
+
+3. KEY FINDINGS
+----------------------------------------------------------------------
+a) Unauthorized USB device — volume label IAMAN $_@ (not "Authorized USB")
+b) Quick format anti-forensics — active filesystem empty except label
+c) 17 files recovered via FAT metadata from unallocated clusters
+d) Residual [Secret Project] Office content in unallocated space
+
+4. RECOVERED FILES (SUMMARY)
+----------------------------------------------------------------------
+DESIGN: winter_storm.amr, winter_whether_advisory.zip
+pricing decision: my_favorite_cars.db, my_favorite_movies.7z, new_years_day.jpg, super_bowl.avi
+PROGRESS: my_friends.svg, my_smartphone.png, new_year_calendar.one
+PROPOSAL: a_gift_from_you.gif, landscape.png
+technical review: diary_#1d.txt through diary_#3p.txt (6 files)
+
+5. ARTEFACTS NOT ON RM#2
+----------------------------------------------------------------------
+Browser history, Windows event logs, registry hives, user account databases,
+installed program lists, and email artefacts were NOT present on this USB
+image. These require examination of the PC image (out of scope).
+
+6. POLICY VIOLATIONS (EVIDENCE-SUPPORTED — RM#2 ONLY)
+----------------------------------------------------------------------
+- Confidential project files on removable USB media (17 recovered files)
+- Non-standard volume label IAMAN $_@ observed on the image
+- Anti-forensics: quick format (active directory cleared; deleted metadata remains)
+
+Note: Browser history, registry, event logs, email, user accounts, installed
+programs, and downloads were NOT present on this USB image (N/A).
+
+7. TOOLS USED
+----------------------------------------------------------------------
+Python 3.13, pytsk3 (The Sleuth Kit), hashlib, Pillow (documentation)
+
+8. RECOMMENDATIONS
+----------------------------------------------------------------------
+- Further file recovery may use content-based carving on RM#2 unallocated space
+- PC-resident correlation (USBSTOR, ShellBags) requires separate PC image examination
+
+Examiner: _________________________  Date: 28/06/2026

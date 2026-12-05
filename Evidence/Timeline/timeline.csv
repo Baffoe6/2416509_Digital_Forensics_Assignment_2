@@ -1,0 +1,6 @@
+Timestamp,Event,Source,Details
+2015-03-24 15:02:36 UTC,Volume label entry MTime,RM#2 pytsk3 root,IAMAN $_@ (observed on image)
+2015-03-24,Quick format indicator,RM#2 active FAT32,User directory cleared; system entries only
+2026-06-28 08:16:38 UTC,Hash verification,MD5/SHA-1 vs NIST,MATCH — integrity confirmed
+2026-06-28 08:20 UTC,Filesystem analysis,pytsk3 FAT32,5 active entries; no live user files
+2026-06-28 08:30 UTC,Metadata recovery,FAT dir entry parser,17 deleted files recovered from RM#2

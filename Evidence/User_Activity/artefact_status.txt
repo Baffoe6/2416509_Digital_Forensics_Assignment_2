@@ -1,0 +1,5 @@
+ARTEFACT STATUS: NOT AVAILABLE ON RM#2
+User activity artefacts (Jump Lists, Recent Documents, LNK files) reside
+on the PC Windows installation, not on this USB image.
+All user-activity findings in this submission are limited to RM#2 filesystem
+and residual cluster data only.

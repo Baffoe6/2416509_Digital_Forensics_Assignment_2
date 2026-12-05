@@ -1,0 +1,25 @@
+DELETED FILE ENTRIES — RM#2
+======================================================================
+Evidence: cfreds_2015_data_leakage_rm#2.dd only
+Method: FAT32 LFN/8.3 directory entry parsing (residual unallocated clusters)
+Tool: pytsk3 (active FS) + custom Python parser (deleted metadata)
+
+ACTIVE FILESYSTEM (pytsk3)
+----------------------------------------------------------------------
+TSK root directory walk: no active user files (post quick-format state).
+Volume label entry present: IAMAN $_@ (MTime 2015-03-24 15:02:36 UTC).
+
+METADATA RECOVERY
+----------------------------------------------------------------------
+17 deleted file entries recovered with filenames and sizes.
+See: metadata_recovered_files.txt and metadata_recovered_files.json
+
+RESIDUAL CONTENT
+----------------------------------------------------------------------
+[Secret Project] Office metadata observed in unallocated cluster strings.
+See: Evidence/04_Artefact_Analysis/string_scan_results.txt
+
+CONCLUSION
+----------------------------------------------------------------------
+Quick format cleared the active directory; deleted entries and file
+content residuals remain recoverable from the RM#2 image.

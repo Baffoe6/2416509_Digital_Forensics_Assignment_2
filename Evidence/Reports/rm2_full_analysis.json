@@ -1,0 +1,207 @@
+{
+  "partitions": [
+    {
+      "addr": 0,
+      "start": 0,
+      "length": 1,
+      "description": "Primary Table (#0)",
+      "flags": 4
+    },
+    {
+      "addr": 1,
+      "start": 0,
+      "length": 128,
+      "description": "Unallocated",
+      "flags": 2
+    },
+    {
+      "addr": 2,
+      "start": 128,
+      "length": 2097152,
+      "description": "Win95 FAT32 (0x0b)",
+      "flags": 1
+    },
+    {
+      "addr": 3,
+      "start": 2097280,
+      "length": 5724032,
+      "description": "Unallocated",
+      "flags": 2
+    }
+  ],
+  "filesystems": [
+    {
+      "partition_addr": 0,
+      "offset_bytes": 0,
+      "error": "FS_Info_Con: (tsk3.cpp:327) Unable to open the image as a filesystem at offset: 0x00000000 with error: Cannot determine file system type"
+    },
+    {
+      "partition_addr": 1,
+      "offset_bytes": 0,
+      "error": "FS_Info_Con: (tsk3.cpp:327) Unable to open the image as a filesystem at offset: 0x00000000 with error: Cannot determine file system type"
+    },
+    {
+      "partition_addr": 2,
+      "offset_bytes": 65536,
+      "fs_type": 8,
+      "block_size": 512,
+      "block_count": 2097152,
+      "root_inum": 2,
+      "volume_name": 512,
+      "entry_count": 1,
+      "entries": [
+        {
+          "error": "argument 2 must be int, not None",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "partition_addr": 3,
+      "offset_bytes": 1073807360,
+      "error": "FS_Info_Con: (tsk3.cpp:327) Unable to open the image as a filesystem at offset: 0x40010000 with error: Cannot determine file system type"
+    }
+  ],
+  "image_path": "c:\\Users\\BAFFO\\Downloads\\Digital Forensics\\MID_MODULE_ASSIGNMENT\\cfreds_2015_data_leakage_rm#2\\cfreds_2015_data_leakage_rm#2\\cfreds_2015_data_leakage_rm#2.dd",
+  "image_size": 4004511744,
+  "hashes": {
+    "file": "cfreds_2015_data_leakage_rm#2.dd",
+    "size_bytes": 4004511744,
+    "md5": "B4644902ACAB4583A1D0F9F1A08FAA77",
+    "sha1": "048961A85CA3ECED8CC73F1517442D31D4DCA0A3",
+    "sha256": "D930AFA23F8905E88A28041786EDBE3791B5BF41B01468027EE27A19CD59D407",
+    "expected_md5": "B4644902ACAB4583A1D0F9F1A08FAA77",
+    "expected_sha1": "048961A85CA3ECED8CC73F1517442D31D4DCA0A3",
+    "md5_match": true,
+    "sha1_match": true,
+    "verification_timestamp": "2026-06-28T08:17:50.717397Z"
+  },
+  "analysis_timestamp": "2026-06-28T08:17:50.791983Z",
+  "string_hits": [
+    {
+      "keyword": "Secret Project",
+      "offset": 13687398,
+      "context": "\u0000\u001f\u0004\u0004\u0000\u0000\u0000\u0002\u0000\u0000\u0000\u000f\u0000\r\ufffd\u0000\u0000\u0000\u0000\u0000\ufffd\u000f\u0004\u0000\u0000\u0000\u0006\u0000\u0000\u0000\u0000\u0000\ufffd\u000f%\u0000\u0000\u0000[Secret Project]\u000b\u000b\u000brevised_points.ppt\u0000\u0000\ufffd\u000fb\u0000\u0000\u0000&\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0001\u0000\u0011\u0000\u0000\u0000\u0000\u0000c\u0000\u0001\u0000\u0001\u0000\u0001\u00000\u0000\u0001\u0000\u0000\u0000\u0000\u0000c\u0000"
+    },
+    {
+      "keyword": "Secret Project",
+      "offset": 18697593,
+      "context": " PowerPoint Slide\u0000\r\u0000\u0000\u0000Bitmap Image\u0000&\u0000\u0000\u0000[Secret Project]   revised_points.ppt\u0000@\u0000\u0000\u0000HIF Research on the University of Maryl"
+    },
+    {
+      "keyword": "Secret Project",
+      "offset": 35256502,
+      "context": "\ufffd\u0000\b\u0000\u0000\u0000\r\ufffd\u0000\u0000\u0000\u0000\ufffd\u0001\u0012\u00004\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000(\u0000 \u0000\u0000\u0000\u0000\u0000<\u0000)\u0000\u0000[Secret Project]\n\n\nprice_analysis_#2.xls<\u0000 \u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0012\u0000\u001c\u0000\u0000\u0000\u0000\u0000(\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ufffd\u0000\ufffd\n\u000f"
+    },
+    {
+      "keyword": "Secret Project",
+      "offset": 48010049,
+      "context": "\ufffd\u0000\b\u0000\u0000\u0000\r\ufffd\u0000\u0000\u0000\u0000\ufffd\u0001\u0012\u00004\u0002\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000$\u0000 \u0000\u0000\u0000\u0000\u0000<\u0000%\u0000\u0000[Secret Project]\n\n\nmarket_shares.xls<\u0000 \u0000\u0000\u0000/\u0000\u0000\u0000\u0000\u0000\u0010\u00000\u0000\u0000\u0000\u0000\u0000\u0012\u00000\u0000\u0000\u0000\u0000\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ufffd\u0000\ufffd\n\u000f\u0000\u0004\ufffd\ufffd"
+    },
+    {
+      "keyword": "Secret Project",
+      "offset": 57108993,
+      "context": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000[Secret Project]\r\r\r\r\r\r\r\r\r\rProgress #3.doc\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\rThis file is one of "
+    },
+    {
+      "keyword": "Secret Project",
+      "offset": 105439069,
+      "context": "\u0000\u001f\u0004\u0004\u0000\u0000\u0000\u0002\u0000\u0000\u0000\u000f\u0000\r\ufffd\u0000\u0000\u0000\u0000\u0000\ufffd\u000f\u0004\u0000\u0000\u0000\u0006\u0000\u0000\u0000\u0000\u0000\ufffd\u000f*\u0000\u0000\u0000[Secret Project]\u000b\u000b\u000btechnical_review_#2.ppt\u0000\u0000\ufffd\u000f>\u0000\u0000\u0000+\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0001\u0000\u0011\u0000\u0000\u0000\u0000\u0000c\u0000\u0003\u0000\u0003\u0000\u0003\u00000\u0000\u0001\u0000\u0000"
+    },
+    {
+      "keyword": "Secret Project",
+      "offset": 105736921,
+      "context": " Drawing\u0000\u0016\u0000\u0000\u0000Microsoft Excel Chart\u0000+\u0000\u0000\u0000[Secret Project]   technical_review_#2.ppt\u0000E\u0000\u0000\u0000Scientific Data Stewardship Pilot "
+    },
+    {
+      "keyword": "Secret Project",
+      "offset": 105765377,
+      "context": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000[Secret Project]\r\r\r\r\r\r\r\r\r\rTechnical Review #3.doc\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\rThis file is"
+    },
+    {
+      "keyword": "Secret Project",
+      "offset": 108367894,
+      "context": "\u0000\u001f\u0004\u0004\u0000\u0000\u0000\u0002\u0000\u0000\u0000\u000f\u0000\r\ufffd\ufffd\u0000\u0000\u0000\u0000\u0000\ufffd\u000f\u0004\u0000\u0000\u0000\u0006\u0000\u0000\u0000\u0000\u0000\ufffd\u000f*\u0000\u0000\u0000[Secret Project]\u000b\u000b\u000btechnical_review_#3.ppt\u0000\u0000\ufffd\u000fb\u0000\u0000\u0000+\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0001\u0000\u0011\u0000\u0000\u0000\u0000\u0000c\u0000\u0000\u0000\u0000\u0000\u0000\u00000\u0000\u0001\u0000\u0000"
+    },
+    {
+      "keyword": "Secret Project",
+      "offset": 108440220,
+      "context": "0_Office Theme\u0000\u0010\u0000\u0000\u000011_Office Theme\u0000+\u0000\u0000\u0000[Secret Project]   technical_review_#3.ppt\u0000.\u0000\u0000\u0000SURVIVAL SIGNALS  LISTENING TO YOU"
+    },
+    {
+      "keyword": "IAMAN",
+      "offset": 4259840,
+      "context": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000IAMAN $_@  \b\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000R\ufffdxF\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+    },
+    {
+      "keyword": ".doc",
+      "offset": 57109029,
+      "context": "\u0000\u0000\u0000[Secret Project]\r\r\r\r\r\r\r\r\r\rProgress #3.doc\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\rThis file is one of Govdocs (\u0013 HYPERLINK \"http://digital"
+    },
+    {
+      "keyword": ".doc",
+      "offset": 100951652,
+      "context": "dings/Microsoft_Word_97_-_2003_Document1.doc\ufffd]\tpTU\ufffd>\ufffd\ufffd,\u0004\ufffd\u0016\u0002\"\\\u0016C\u0632\ufffd\u0018\u0003\ufffd1\u0006\u0012\"a\ufffdH\ufffd\u229d\ufffdM\ufffdI\ufffd\ufffd\ufffd\ufffdI\ufffdof\f\ufffd\u0010\ufffd\u0499\u0007o\u0018t,\u02875R\u01683\u0003\ufffd\u001be):\ufffd\ufffd\ufffd\ufffd"
+    },
+    {
+      "keyword": ".doc",
+      "offset": 103357716,
+      "context": "dings/Microsoft_Word_97_-_2003_Document1.docPK\u0001\u0002-\u0000\u0014\u0000\u0006\u0000\b\u0000\u0000\u0000!\u0000\ufffdf/\ufffdb\u001a\u0000\u0000\ufffd\ufffd\u0000\u0000\u0015\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ufffdM>\u0000word/media/image2.wmfPK\u0001\u0002-\u0000\n\u0000\u0000"
+    },
+    {
+      "keyword": ".doc",
+      "offset": 105765421,
+      "context": "et Project]\r\r\r\r\r\r\r\r\r\rTechnical Review #3.doc\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\rThis file is one of Govdocs (\u0013 HYPERLINK \"http://digital"
+    },
+    {
+      "keyword": ".xls",
+      "offset": 35256537,
+      "context": "\u0000)\u0000\u0000[Secret Project]\n\n\nprice_analysis_#2.xls<\u0000 \u0000\u0000\u0000\u001b\u0000\u0000\u0000\u0000\u0000\u0010\u0000\u001c\u0000\u0000\u0000\u0000\u0000\u0012\u0000\u001c\u0000\u0000\u0000\u0000\u0000(\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ufffd\u0000\ufffd\n\u000f\u0000\u0004\ufffd\ufffd\n\u0000\u0000\u0012\u0000\n\ufffd\b\u0000\u0000\u0000\u0002\u0004\u0000\u0000\u0000\n\u0000\u0000\ufffd\u0000\u000b\ufffdL\u0000\u0000\u0000\u007f\u0000\u0001\u0000"
+    },
+    {
+      "keyword": ".xls",
+      "offset": 48010080,
+      "context": "\u0000\u0000\u0000<\u0000%\u0000\u0000[Secret Project]\n\n\nmarket_shares.xls<\u0000 \u0000\u0000\u0000/\u0000\u0000\u0000\u0000\u0000\u0010\u00000\u0000\u0000\u0000\u0000\u0000\u0012\u00000\u0000\u0000\u0000\u0000\u0000$\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ufffd\u0000\ufffd\n\u000f\u0000\u0004\ufffd\ufffd\n\u0000\u0000\u0012\u0000\n\ufffd\b\u0000\u0000\u0000\u0002\ufffd\u0000\u0000\u0000\n\u0000\u0000\ufffd\u0000\u000b\ufffdL\u0000\u0000\u0000\u007f\u0000\u0001\u0000"
+    },
+    {
+      "keyword": ".ppt",
+      "offset": 13687430,
+      "context": "\u0000\ufffd\u000f%\u0000\u0000\u0000[Secret Project]\u000b\u000b\u000brevised_points.ppt\u0000\u0000\ufffd\u000fb\u0000\u0000\u0000&\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0001\u0000\u0011\u0000\u0000\u0000\u0000\u0000c\u0000\u0001\u0000\u0001\u0000\u0001\u00000\u0000\u0001\u0000\u0000\u0000\u0000\u0000c\u0000\u0001\u0000\u0001\u0000\u0001\u00006\u0000\u0001\u0000\u0000\u0000\u0000\u0004c\u0000\u0000\u0004\u0001\u0000\u0001\u0000\u0001\u00006\u0000\u0012\u0000\u0000\u0000\u0000\u0004"
+    },
+    {
+      "keyword": ".ppt",
+      "offset": 18697625,
+      "context": "ge\u0000&\u0000\u0000\u0000[Secret Project]   revised_points.ppt\u0000@\u0000\u0000\u0000HIF Research on the University of Maryland Electron Ring (UMER)\u0000\n\u0000\u0000\u0000We "
+    },
+    {
+      "keyword": ".ppt",
+      "offset": 104265864,
+      "context": "crosoft_PowerPoint_97-2003_Presentation1.ppt\ufffd\t\ufffdM\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd9\ufffd\ufffds'2\u05acYB\ufffd\")\u0011!\n_\u0662\u0137\ufffdf\u0019\ufffdm\u0018\ufffdX\ufffd\ufffdk!\ufffdl\ufffdRJ\ufffd\ufffd\ufffd$E\ufffdW\u0252\ufffd\ufffdH*\ufffd\ufffdMT\ufffd\ufffd\ufffd}\u0016s\ufffd33"
+    },
+    {
+      "keyword": ".ppt",
+      "offset": 104605892,
+      "context": "crosoft_PowerPoint_97-2003_Presentation1.pptPK\u0001\u0002-\u0000\u0014\u0000\u0006\u0000\b\u0000\u0000\u0000!\u0000S\u001aK*hh\u0000\u0000\u0000\ufffd\u0000\u0000\u001e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000j\u0001\u0006\u0000word/embeddings/oleObject7.bin"
+    },
+    {
+      "keyword": ".ppt",
+      "offset": 105439106,
+      "context": "\u0000\u0000[Secret Project]\u000b\u000b\u000btechnical_review_#2.ppt\u0000\u0000\ufffd\u000f>\u0000\u0000\u0000+\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0001\u0000\u0011\u0000\u0000\u0000\u0000\u0000c\u0000\u0003\u0000\u0003\u0000\u0003\u00000\u0000\u0001\u0000\u0000\u0000\u0000\u0000c\u0000\u0003\u0000\u0003\u0000\u0003\u00006\u0000\u0019\u0000\u0000\u0000\u0000\u0004c\u0000\u0000\u0004\u0003\u0000\u0003\u0000\u0003\u00006\u0000\u0000\u0000\ufffd\u000f\u0014\u0000"
+    },
+    {
+      "keyword": ".ppt",
+      "offset": 105736958,
+      "context": "\u0000\u0000[Secret Project]   technical_review_#2.ppt\u0000E\u0000\u0000\u0000Scientific Data Stewardship Pilot Studies \ufffd  Engineering and Science\u0000\u0018\u0000"
+    },
+    {
+      "keyword": ".ppt",
+      "offset": 108367931,
+      "context": "\u0000\u0000[Secret Project]\u000b\u000b\u000btechnical_review_#3.ppt\u0000\u0000\ufffd\u000fb\u0000\u0000\u0000+\u0000\u0000\u0000\u0000\u0000\u0000\b\u0000\u0000\u0001\u0000\u0011\u0000\u0000\u0000\u0000\u0000c\u0000\u0000\u0000\u0000\u0000\u0000\u00000\u0000\u0001\u0000\u0000\u0000\u0000\u0000c\u0000\u0000\u0000\u0000\u0000\u0000\u00006\u0000\u0001\u0000\u0000\u0000\u0000\u0004c\u0000\u0000\u0004\u0000\u0000\u0000\u0000\u0000\u00006\u0000\u0017\u0000\u0000\u0000\u0000\u0004"
+    },
+    {
+      "keyword": ".ppt",
+      "offset": 108440257,
+      "context": "\u0000\u0000[Secret Project]   technical_review_#3.ppt\u0000.\u0000\u0000\u0000SURVIVAL SIGNALS  LISTENING TO YOUR INTUITION\u0000\u0010\u0000\u0000\u0000FORCED TEAMING \u0000\u0011\u0000\u0000\u0000C"
+    }
+  ]
+}

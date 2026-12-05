@@ -1,0 +1,20 @@
+CFReDS RM#2 FILE SYSTEM LISTING
+============================================================
+
+Partition offset: 0
+FS Type: FS_Info_Con: (tsk3.cpp:327) Unable to open the image as a filesystem at offset: 0x00000000 with error: Cannot determine file system type
+------------------------------------------------------------
+
+Partition offset: 0
+FS Type: FS_Info_Con: (tsk3.cpp:327) Unable to open the image as a filesystem at offset: 0x00000000 with error: Cannot determine file system type
+------------------------------------------------------------
+
+Partition offset: 65536
+FS Type: 8
+------------------------------------------------------------
+ERROR: {'error': 'argument 2 must be int, not None', 'path': '/'}
+
+Partition offset: 1073807360
+FS Type: FS_Info_Con: (tsk3.cpp:327) Unable to open the image as a filesystem at offset: 0x40010000 with error: Cannot determine file system type
+------------------------------------------------------------
+

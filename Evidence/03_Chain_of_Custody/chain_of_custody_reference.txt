@@ -1,0 +1,18 @@
+CHAIN OF CUSTODY — REFERENCE COPY
+======================================================================
+The signed Chain of Custody form is stored at:
+
+  Documents/Chain_of_Custody.docx
+
+Evidence ID:        RM2-2015-001
+Examiner:           2416509 (Student Examiner)
+Image name:         cfreds_2015_data_leakage_rm#2.dd
+Examination date:   28 June 2026
+Examination time:   08:00 – 12:00 UTC
+
+MD5:     B4644902ACAB4583A1D0F9F1A08FAA77  (VERIFIED)
+SHA-1:   048961A85CA3ECED8CC73F1517442D31D4DCA0A3  (VERIFIED)
+SHA-256: D930AFA23F8905E88A28041786EDBE3791B5BF41B01468027EE27A19CD59D407
+
+Storage location: Examiner local secure storage (read-only working copy)
+Signature: See Documents/Chain_of_Custody.docx

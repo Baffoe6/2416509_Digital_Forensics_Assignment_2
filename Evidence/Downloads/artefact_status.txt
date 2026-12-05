@@ -1,0 +1,4 @@
+ARTEFACT STATUS: NOT AVAILABLE ON RM#2
+Downloads folder history is a PC-resident artefact (NTFS user profile).
+This removable USB FAT32 image (cfreds_2015_data_leakage_rm#2.dd) contains
+no Windows Downloads directory or browser download database.
